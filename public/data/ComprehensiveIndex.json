@@ -1,0 +1,19 @@
+{
+    "backgroundColor": "transparent",
+    "radar": {
+      "indicator": [
+        { "name": "经济规模", "max": 100 },
+        { "name": "金融活力", "max": 100 },
+        { "name": "消费能力", "max": 100 },
+        { "name": "创新水平", "max": 100 },
+        { "name": "外贸竞争力", "max": 100 }
+      ],
+      "splitLine": { "lineStyle": { "color": "#444" } },
+      "axisName": { "color": "#fff" }
+    },
+    "series": [{
+      "type": "radar",
+      "data": [{ "value": [95, 92, 88, 90, 85], "name": "广东省", "areaStyle": { "color": "rgba(246,200,76,0.4)" } }]
+    }]
+  }
+  

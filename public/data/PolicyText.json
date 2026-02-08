@@ -1,0 +1,47 @@
+{
+    "backgroundColor": "transparent",
+    "title": {
+      "text": "政策热点词云",
+      "left": "center",
+      "top": "5%",
+      "textStyle": { "color": "#ffffff", "fontSize": 18 }
+    },
+    "tooltip": {
+      "show": true
+    },
+    "series": [
+      {
+        "type": "wordCloud",
+        "shape": "circle",
+        "sizeRange": [14, 60],
+        "rotationRange": [0, 0],
+        "gridSize": 6,
+        "textStyle": {
+          "fontFamily": "sans-serif",
+          "fontWeight": "bold",
+          "shadowBlur": 6,
+          "shadowColor": "#000",
+          "color": "#f6c84c"
+        },
+        "emphasis": {
+          "focus": "self",
+          "textStyle": { "shadowBlur": 10, "shadowColor": "#27aaff" }
+        },
+        "data": [
+          { "name": "金融创新", "value": 180, "textStyle": { "color": "#f6c84c" } },
+          { "name": "制造业升级", "value": 160, "textStyle": { "color": "#27aaff" } },
+          { "name": "数字经济", "value": 140, "textStyle": { "color": "#00ffb4" } },
+          { "name": "绿色发展", "value": 120, "textStyle": { "color": "#ff8c00" } },
+          { "name": "粤港澳大湾区", "value": 110, "textStyle": { "color": "#ffd700" } },
+          { "name": "外贸稳定", "value": 100, "textStyle": { "color": "#27aaff" } },
+          { "name": "消费升级", "value": 90, "textStyle": { "color": "#00ffb4" } },
+          { "name": "科技创新", "value": 85, "textStyle": { "color": "#ff8c00" } },
+          { "name": "金融开放", "value": 80, "textStyle": { "color": "#f6c84c" } },
+          { "name": "资本市场", "value": 78, "textStyle": { "color": "#00ffb4" } },
+          { "name": "中小企业支持", "value": 72, "textStyle": { "color": "#27aaff" } },
+          { "name": "双循环战略", "value": 70, "textStyle": { "color": "#ffd700" } }
+        ]
+      }
+    ]
+  }
+  

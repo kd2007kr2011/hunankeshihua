@@ -1,0 +1,402 @@
+<!-- <template>
+<div class="wrapper">
+  <div class="head">
+    <div style="display: flex; height: 100%; gap: 24px">
+      <DvDecoration8/>
+      <div class="text-wrapper" style="flex-shrink: 0;">
+        广东省智慧基础设施发展状况
+      </div>
+      <DvDecoration8 :reverse="true"/>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="col1">
+      <img class="simple-img-title" src="../assets/1-1-1.png"></img>
+      <DvBorderBox12>
+        <div class="cell">
+          <StackedLineChart optionfile="StackedLineChart01a.json"/>
+        </div>
+      </DvBorderBox12>
+      <DvBorderBox12>
+        <div class="cell">
+          <BasicBar optionfile="BasicBar01a.json"/>
+        </div>
+      </DvBorderBox12>
+      <img class="simple-img-title" src="../assets/1-1-3.png"></img>
+      <DvBorderBox12>
+        <div class="cell">
+          <StackedColumnChart optionfile="StackedColumnChart01a.json"/>
+        </div>
+      </DvBorderBox12>      
+    </div>
+    
+    <div class="col2">
+      <DvBorderBox8>
+        <div class="cell">
+          <ScatterMap3D optionfile="ScatterMap3D_Guangdong.json"/>
+          
+        </div>
+      </DvBorderBox8>
+    </div>
+
+    <div class="col3">
+      <img class="simple-img-title" src="../assets/1-3-1.png"></img>
+      <DvBorderBox12>
+        <div class="cell-col">
+          <TextBox style="height:15%" text="2023年各级公路里程占比"/>
+          <div class="cell--dense">
+            <DoughnutChart01 optionfile="DoughnutChart01a.json" tablefile="CapsuleChart01.json"/>
+          </div>
+        </div>
+      </DvBorderBox12>
+      <DvBorderBox12>
+        <div class="cell">
+          <StackedLineChart optionfile="StackedLineChart01b.json"/>
+        </div>
+      </DvBorderBox12>
+      <DvBorderBox12>
+        <div class="cell">
+          <HorizonalBar optionfile="HorizonalBar01a.json"/>
+        </div>
+      </DvBorderBox12>
+    </div>
+
+    <div class="footer">  
+      <DvBorderBox12>
+        <div class="cell" style="align-items: center;">
+          <img style="height: 260px;" src="../assets/1-2-1.png"></img>
+        </div>
+      </DvBorderBox12>
+    </div>
+  </div>
+</div>
+</template> -->
+
+<!-- <script setup>
+import StackedLineChart from '@/charts/StackedLineChart.vue';
+import GEOSVGScatter from '@/charts/GEOSVGScatter.vue';
+import PieChart from '@/charts/PieChart.vue';
+import BasicBar from '@/charts/BasicBar.vue';
+import WordCloud from '@/charts/WordCloud.vue';
+import ScatterMap3D from '@/charts/ScatterMap3D.vue';
+import StackedColumnChart from '@/charts/StackedColumnChart.vue';
+import DoughnutChart from '@/charts/DoughnutChart.vue';
+import DoughnutChart01 from '@/charts/DoughnutChart01.vue';
+import HorizonalBar from '@/charts/HorizonalBar.vue';
+import ImageText from '@/charts/ImageText.vue';
+import TextBox from '@/charts/TextBox.vue';
+
+</script> -->
+
+<!-- <style lang="scss" scoped>
+.wrapper {
+  height: 1080px;
+  width: 1728px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 30px 30px 30px;
+  box-sizing: border-box;
+  gap: 16px;
+  
+  .head {
+    font-size: 36px;
+    color: white;
+    height: 5%;
+    box-sizing: border-box;
+    
+    .text-wrapper {
+      height: 100%;
+      display: flex;
+      align-items: center;    
+      justify-content: center;
+    }
+  }
+
+  .grid {
+    height: 95%;
+    width: 100%;
+    display: grid;
+    grid-template-areas:
+      "col1 col2 col3"
+      "col1 col2 col3"
+      "col1 footer col3";
+    grid-template-columns: 28% 42% 28%;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 16px;
+    
+    .col1 {
+      grid-area: col1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .col2 {
+      grid-area: col2;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 16px;
+    }
+
+    .col3 {
+      grid-area: col3;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .footer {
+      grid-area: footer;
+      display: flex;
+      gap: 16px;
+    }
+
+    @mixin cell($direction: row, $pad: 16px) {
+      height: 100%;
+      box-sizing: border-box;
+      display: flex;
+      justify-content: center;
+      flex-direction: $direction;
+      @if $pad != 0 { padding: $pad; }
+    }    
+    .cell {
+      @include cell;
+    }
+    .cell--dense {
+      @include cell(row, 0);
+    }
+    .cell-col {
+      @include cell(column);    // 列布局，仍带 20px
+    }
+    .cell-col--dense {
+      @include cell(column, 0); // 列布局，无 padding
+    }
+  }
+}
+
+
+</style> -->
+
+
+
+<template>
+  <div class="wrapper">
+
+    <!-- 顶部标题区 -->
+    <div class="header">
+      <div class="header-content">
+        <DvDecoration8 />
+        <div class="title-text"></div>
+        <div class="text-wrapper" style="flex-shrink: 0;">
+          广东省金融与经济发展态势分析平台
+      </div>
+        <DvDecoration8 :reverse="true" />
+      </div>
+      <div class="sub-text">数据来源：广东省统计局 · 广东省商务厅 · 广东金融局</div>
+    </div>
+
+    <!-- 主体三列布局 -->
+    <div class="grid">
+
+      <!-- 左侧：宏观经济 -->
+
+
+      <div class="col1">
+        <DvBorderBox1>
+          <div class="cell-col">
+            <div class="chart-title-glow">
+              GDP增长趋势（2015–2024）
+            </div>
+
+            <StackedLineChart optionfile="GDPGrowthTrend.json"/>
+          </div>
+        </DvBorderBox1>
+
+        <!-- <DvBorderBox12>
+          <div class="cell-col">
+            <TextBox text="产业结构占比"/>
+            <DoughnutChart01 optionfile="IndustryStructure.json"/>
+          </div>
+        </DvBorderBox12> -->
+
+        <!-- <DvBorderBox12>
+          <div class="cell-col">
+            <TextBox text="各地市GDP总量对比"/>
+            <BasicBar optionfile="CityGDPBar.json"/>
+          </div>
+        </DvBorderBox12> -->
+      </div>
+
+
+      <!-- 中间：地图与经济流向 -->
+      <div class="col2">
+        <DvBorderBox8>
+          <div class="cell-col">
+            <TextBox text="广东省经济活跃度与资金流向图"/>
+            <ScatterMap3D optionfile="GuangdongEconomicFlow.json"/>
+          </div>
+        </DvBorderBox8>
+      </div>
+
+      <!-- 右侧：金融与消费外贸 -->
+      <div class="col3">
+        <DvBorderBox12>
+          <div class="cell-col">
+            <TextBox text="金融业增加值趋势"/>
+            <StackedLineChart optionfile="FinanceValueTrend.json"/>
+          </div>
+        </DvBorderBox12>
+
+        <DvBorderBox12>
+          <div class="cell-col">
+            <TextBox text="消费品零售总额趋势"/>
+            <StackedColumnChart optionfile="RetailTrend.json"/>
+          </div>
+        </DvBorderBox12>
+
+        <DvBorderBox12>
+          <div class="cell-col">
+            <TextBox text="外贸进出口结构"/>
+            <HorizonalBar optionfile="TradeStructure.json"/>
+          </div>
+        </DvBorderBox12>
+      </div>
+
+      <!-- 底部：综合指数与政策 -->
+      <div class="footer">
+        <DvBorderBox12>
+          <div class="cell-col">
+            <TextBox text="广东省经济综合发展指数 (2024)"/>
+            <StackedColumnChart optionfile="ComprehensiveIndex.json"/>
+          </div>
+        </DvBorderBox12>
+
+        <DvBorderBox12>
+          <div class="cell-col">
+            <TextBox text="重点城市经济表现Top榜"/>
+            <BasicBar optionfile="TopCities.json"/>
+          </div>
+        </DvBorderBox12>
+
+        <DvBorderBox12>
+          <div class="cell-col">
+            <TextBox text="政策信息与未来展望"/>
+            <WordCloud optionfile="PolicyText.json"/>
+          </div>
+        </DvBorderBox12>
+      </div>
+
+    </div>
+  </div>
+</template>
+
+<script setup>
+import StackedLineChart from '@/charts/StackedLineChart.vue'
+import BasicBar from '@/charts/BasicBar.vue'
+import ScatterMap3D from '@/charts/ScatterMap3D.vue'
+import StackedColumnChart from '@/charts/StackedColumnChart.vue'
+import DoughnutChart01 from '@/charts/DoughnutChart01.vue'
+import HorizonalBar from '@/charts/HorizonalBar.vue'
+import WordCloud from '@/charts/WordCloud.vue'
+import TextBox from '@/charts/TextBox.vue'
+</script>
+
+<style lang="scss" scoped>
+.wrapper {
+  height: 1080px;
+  width: 1728px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 30px 30px 30px;
+  box-sizing: border-box;
+  gap: 12px;
+  background-color: #0d1424;
+  color: #fff;
+}
+
+/* 顶部标题 */
+.header {
+  grid-area: header;
+  height: 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  .header-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 38px;
+    font-weight: 600;
+    color: #f6c84c;
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+  }
+  .sub-text {
+    font-size: 14px;
+    color: #aab2c2;
+    margin-top: 4px;
+  }
+}
+
+/* 主体布局 */
+.grid {
+  height: 92%;
+  width: 100%;
+  display: grid;
+  grid-template-areas:
+    "col1 col2 col3"
+    "footer footer footer";
+  grid-template-columns: 30% 40% 30%;
+  grid-template-rows: 70% 30%;
+  gap: 12px;
+
+  .col1 {
+    grid-area: col1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .col2 {
+    grid-area: col2;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .col3 {
+    grid-area: col3;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .footer {
+    grid-area: footer;
+    display: flex;
+    gap: 12px;
+  }
+
+  /* 通用单元样式 */
+  @mixin cell($direction: column, $pad: 12px) {
+    height: 100%;
+    display: flex;
+    flex-direction: $direction;
+    justify-content: center;
+    align-items: center;
+    padding: $pad;
+    box-sizing: border-box;
+  }
+  .cell { @include cell(row); }
+  .cell-col { @include cell(column); }
+}
+.chart-title-glow {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  color: #00eaff;
+  text-shadow: 0 0 8px #00eaff, 0 0 16px #0078ff;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+</style>

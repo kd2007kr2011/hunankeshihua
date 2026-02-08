@@ -1,0 +1,143 @@
+{
+  "title": {
+    "text": "",
+    "left": "center",
+    "top": 10,
+    "textStyle": {
+      "color": "#00eaff",
+      "fontSize": 18,
+      "fontWeight": "bold",
+      "textShadowColor": "#0078ff",
+      "textShadowBlur": 10
+    }
+  },
+  "backgroundColor": "rgba(0,0,0,0)",
+  "tooltip": {
+    "trigger": "item",
+    "formatter": "{b}"
+  },
+  "geo": {
+    "map": "guangdong",
+    "roam": false,
+    "zoom": 1.1,
+    "layoutCenter": ["50%", "52%"],
+    "layoutSize": "90%",
+    "label": {
+      "show": false,
+      "color": "#fff"
+    },
+    "itemStyle": {
+      "areaColor": {
+        "type": "linear",
+        "x": 0,
+        "y": 0,
+        "x2": 1,
+        "y2": 0,
+        "colorStops": [
+          { "offset": 0, "color": "rgba(2,15,45,0.8)" },
+          { "offset": 1, "color": "rgba(0,60,120,0.9)" }
+        ]
+      },
+      "borderColor": "#00eaff",
+      "borderWidth": 1,
+      "shadowColor": "#005aff",
+      "shadowBlur": 15
+    },
+    "emphasis": {
+      "itemStyle": {
+        "areaColor": "rgba(0,180,255,0.5)"
+      },
+      "label": {
+        "show": true,
+        "color": "#fff"
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "资金流向",
+      "type": "lines",
+      "coordinateSystem": "geo",
+      "zlevel": 2,
+      "effect": {
+        "show": true,
+        "period": 5,
+        "trailLength": 0.3,
+        "color": "#00fff6",
+        "symbol": "arrow",
+        "symbolSize": 6
+      },
+      "lineStyle": {
+        "color": "#00eaff",
+        "width": 1.5,
+        "opacity": 0.8,
+        "curveness": 0.25
+      },
+      "data": [
+        { "fromName": "广州", "toName": "深圳", "coords": [[113.2644, 23.1291], [114.0579, 22.5431]] },
+        { "fromName": "广州", "toName": "佛山", "coords": [[113.2644, 23.1291], [113.1214, 23.0215]] },
+        { "fromName": "深圳", "toName": "东莞", "coords": [[114.0579, 22.5431], [113.7518, 23.0207]] },
+        { "fromName": "广州", "toName": "珠海", "coords": [[113.2644, 23.1291], [113.5767, 22.2707]] },
+        { "fromName": "深圳", "toName": "惠州", "coords": [[114.0579, 22.5431], [114.4158, 23.1123]] }
+      ]
+    },
+    {
+      "name": "城市活跃度",
+      "type": "effectScatter",
+      "coordinateSystem": "geo",
+      "zlevel": 3,
+      "rippleEffect": { "brushType": "stroke", "scale": 6 },
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "position": "right",
+        "color": "#fff",
+        "fontSize": 13
+      },
+      "symbolSize": 12,
+      "itemStyle": {
+        "color": "#00fff6",
+        "shadowBlur": 10,
+        "shadowColor": "#00fff6"
+      },
+      "data": [
+        { "name": "广州", "value": [113.2644, 23.1291, 95] },
+        { "name": "深圳", "value": [114.0579, 22.5431, 100] },
+        { "name": "佛山", "value": [113.1214, 23.0215, 78] },
+        { "name": "东莞", "value": [113.7518, 23.0207, 70] },
+        { "name": "珠海", "value": [113.5767, 22.2707, 68] },
+        { "name": "惠州", "value": [114.4158, 23.1123, 55] },
+        { "name": "汕头", "value": [116.6822, 23.3535, 40] },
+        { "name": "湛江", "value": [110.3589, 21.2707, 35] },
+        { "name": "肇庆", "value": [112.4653, 23.0472, 32] },
+        { "name": "清远", "value": [113.056, 23.6818, 30] }
+      ]
+    },
+    {
+      "name": "重点经济节点",
+      "type": "scatter",
+      "coordinateSystem": "geo",
+      "zlevel": 4,
+      "symbol": "circle",
+      "symbolSize": 20,
+      "label": {
+        "show": true,
+        "formatter": "{b}",
+        "color": "#fff",
+        "fontSize": 14
+      },
+      "itemStyle": {
+        "color": "#00eaff",
+        "shadowBlur": 20,
+        "shadowColor": "#00eaff"
+      },
+      "data": [
+        { "name": "广州", "value": [113.2644, 23.1291] },
+        { "name": "深圳", "value": [114.0579, 22.5431] },
+        { "name": "佛山", "value": [113.1214, 23.0215] },
+        { "name": "东莞", "value": [113.7518, 23.0207] },
+        { "name": "珠海", "value": [113.5767, 22.2707] }
+      ]
+    }
+  ]
+}

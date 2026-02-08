@@ -1,0 +1,14 @@
+{
+    "backgroundColor": "transparent",
+    "title": { "text": "2023年各地市GDP（亿元）", "left": "center", "textStyle": { "color": "#fff" } },
+    "tooltip": { "trigger": "axis" },
+    "xAxis": { "type": "category", "data": ["广州","深圳","佛山","东莞","惠州","珠海","汕头","中山","江门","湛江"], "axisLabel": { "color": "#fff" } },
+    "yAxis": { "type": "value", "axisLabel": { "color": "#fff" } },
+    "series": [{
+      "type": "bar",
+      "data": [32000, 31500, 13500, 12000, 9800, 4200, 3700, 3600, 3500, 3100],
+      "itemStyle": { "color": "#f6c84c" },
+      "barWidth": "50%"
+    }]
+  }
+  

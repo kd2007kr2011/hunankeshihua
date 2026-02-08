@@ -1,0 +1,13 @@
+{
+    "backgroundColor": "transparent",
+    "tooltip": { "trigger": "axis" },
+    "xAxis": { "type": "category", "data": ["2018","2019","2020","2021","2022","2023","2024"], "axisLabel": { "color": "#fff" } },
+    "yAxis": { "type": "value", "name": "亿元", "axisLabel": { "color": "#fff" } },
+    "series": [{
+      "type": "bar",
+      "data": [38000, 40000, 39000, 43000, 46000, 49000, 52000],
+      "itemStyle": { "color": "#27aaff" },
+      "barWidth": "45%"
+    }]
+  }
+  

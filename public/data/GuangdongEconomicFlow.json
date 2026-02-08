@@ -1,0 +1,40 @@
+{
+    "backgroundColor": "transparent",
+    "geo": {
+      "map": "guangdong",
+      "roam": true,
+      "zoom": 1.0,
+      "label": { "show": false },
+      "itemStyle": {
+        "areaColor": "#112240",
+        "borderColor": "#409eff"
+      },
+      "emphasis": { "label": { "show": false } }
+    },
+    "series": [
+      {
+        "name": "经济热力",
+        "type": "heatmap",
+        "coordinateSystem": "geo",
+        "data": [
+          { "name": "广州", "value": [113.27, 23.13, 98] },
+          { "name": "深圳", "value": [114.05, 22.55, 96] },
+          { "name": "佛山", "value": [113.12, 23.02, 80] },
+          { "name": "东莞", "value": [113.75, 23.04, 75] },
+          { "name": "惠州", "value": [114.41, 23.09, 70] }
+        ]
+      },
+      {
+        "type": "lines",
+        "coordinateSystem": "geo",
+        "effect": { "show": true, "symbol": "arrow", "symbolSize": 6 },
+        "lineStyle": { "color": "#f6c84c", "width": 2, "curveness": 0.2 },
+        "data": [
+          { "coords": [[113.27, 23.13], [114.05, 22.55]] },
+          { "coords": [[113.27, 23.13], [113.12, 23.02]] },
+          { "coords": [[113.27, 23.13], [113.75, 23.04]] }
+        ]
+      }
+    ]
+  }
+  

@@ -1,0 +1,30 @@
+{
+    "backgroundColor": "transparent",
+    "grid": { "left": "15%", "right": "5%", "top": "5%", "bottom": "5%" },
+    "xAxis": { "type": "value", "axisLabel": { "color": "#fff" } },
+    "yAxis": {
+      "type": "category",
+      "data": ["广州","深圳","佛山","东莞","惠州"],
+      "axisLabel": { "color": "#fff" }
+    },
+    "series": [{
+      "type": "bar",
+      "data": [98, 96, 80, 75, 70],
+      "label": { "show": true, "position": "right", "color": "#fff" },
+      "itemStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 1,
+          "y2": 0,
+          "colorStops": [
+            { "offset": 0, "color": "#27aaff" },
+            { "offset": 1, "color": "#f6c84c" }
+          ]
+        }
+      },
+      "barWidth": "40%"
+    }]
+  }
+  

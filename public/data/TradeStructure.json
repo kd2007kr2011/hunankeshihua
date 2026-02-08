@@ -1,0 +1,50 @@
+{
+    "backgroundColor": "transparent",
+    "title": {
+      "text": "2024年外贸进出口结构",
+      "left": "center",
+      "textStyle": { "color": "#ffffff", "fontSize": 16 }
+    },
+    "tooltip": { "trigger": "axis", "axisPointer": { "type": "shadow" } },
+    "grid": { "left": "15%", "right": "8%", "top": "15%", "bottom": "10%" },
+    "xAxis": {
+      "type": "value",
+      "axisLine": { "lineStyle": { "color": "#555" } },
+      "axisLabel": { "color": "#fff" },
+      "splitLine": { "lineStyle": { "color": "#333" } }
+    },
+    "yAxis": {
+      "type": "category",
+      "data": ["出口", "进口"],
+      "axisLine": { "lineStyle": { "color": "#555" } },
+      "axisLabel": { "color": "#fff", "fontSize": 14 }
+    },
+    "series": [
+      {
+        "type": "bar",
+        "data": [27000, 21000],
+        "label": {
+          "show": true,
+          "position": "right",
+          "color": "#fff",
+          "formatter": "{c} 亿元"
+        },
+        "itemStyle": {
+          "color": {
+            "type": "linear",
+            "x": 0,
+            "y": 0,
+            "x2": 1,
+            "y2": 0,
+            "colorStops": [
+              { "offset": 0, "color": "#27aaff" },
+              { "offset": 1, "color": "#f6c84c" }
+            ]
+          },
+          "barBorderRadius": [5, 5, 5, 5]
+        },
+        "barWidth": "45%"
+      }
+    ]
+  }
+  

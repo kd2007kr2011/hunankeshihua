@@ -1,0 +1,17 @@
+{
+    "backgroundColor": "transparent",
+    "title": { "text": "产业结构占比（2024）", "left": "center", "textStyle": { "color": "#fff" } },
+    "tooltip": { "trigger": "item", "formatter": "{b}: {d}%" },
+    "series": [{
+      "type": "pie",
+      "radius": ["40%", "70%"],
+      "label": { "color": "#fff" },
+      "data": [
+        { "value": 6.5, "name": "第一产业" },
+        { "value": 41.0, "name": "第二产业" },
+        { "value": 52.5, "name": "第三产业" }
+      ],
+      "color": ["#27aaff", "#f6c84c", "#00ffb4"]
+    }]
+  }
+  
